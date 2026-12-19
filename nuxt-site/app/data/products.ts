@@ -53,3 +53,13 @@ export const products: Product[] = [
 ]
 
 export const getProduct = (slug: string) => products.find(p => p.slug === slug)
+
+// Products on the launch schedule. Shown as "Coming soon" until gumroadUrl is set. Move an item into `products` when it launches.
+export interface UpcomingProduct { name: string; summary: string; price: string; target: string }
+export const upcoming: UpcomingProduct[] = [
+  { name: 'Ramadan Planner 2027', summary: 'Planner for the Ramadan month, with daily and weekly pages.', price: 'About $6', target: 'Launch by mid-January 2027' },
+  { name: 'Debt Payoff Tracker Kit', summary: 'Track balances, payments and progress toward debt-free.', price: 'About $5', target: 'Pipeline' },
+  { name: 'Savings Challenge Pack', summary: 'Printable savings challenges to build a habit one week at a time.', price: 'About $4', target: 'Pipeline' },
+  { name: 'Weekly Meal Planner and Grocery List', summary: 'Plan the week\'s meals and build a shopping list in one place.', price: 'About $5', target: 'Pipeline' },
+  { name: 'Money Reset Bundle', summary: 'The planner, debt tracker and savings pack in one bundle.', price: 'Bundle price', target: 'Later' }
+]

@@ -14,12 +14,22 @@
           </div>
         </div>
       </div>
+
+      <h2>Coming next</h2>
+      <div class="grid">
+        <div v-for="u in upcoming" :key="u.name" class="card">
+          <h3>{{ u.name }}</h3>
+          <p>{{ u.summary }}</p>
+          <p class="price">{{ u.price }}</p>
+          <p class="tag">{{ u.target }}</p>
+        </div>
+      </div>
     </div>
   </main>
 </template>
 
 <script setup lang="ts">
-import { products } from '~/data/products'
+import { products, upcoming } from '~/data/products'
 useSeoMeta({
   title: 'Shop | Ivory & Saffron',
   description: 'Shop planners and printables from Ivory & Saffron. Digital downloads and paperback copies.'
