@@ -3,33 +3,53 @@
     <div class="wrap">
       <h1>Terms and conditions</h1>
       <p class="tag">Last updated 20 December 2026</p>
-      <p class="notice">Draft for the business owner to review before publishing.</p>
 
       <h2>1. About us</h2>
-      <p>This website is operated by Ivory &amp; Saffron (ZAH Solutions), Pakistan. By using this site you agree to these terms.</p>
+      <p>This website is operated by Ivory &amp; Saffron (ZAH Solutions), Pakistan. By using this site, buying a product or downloading a free file, you agree to these terms. If you do not agree, please do not use the site.</p>
 
       <h2>2. Products</h2>
-      <p>We sell digital planners and printables, and some are free. Digital files are delivered through Gumroad after purchase. Paperback copies are sold and shipped by Amazon under Amazon's terms.</p>
+      <p>We sell digital planners and printables, and some are free. Digital files are delivered through Gumroad after purchase. Paperback copies are sold and shipped by Amazon under Amazon's terms. Product descriptions are as accurate as we can make them, but layouts, page counts and file sizes may change over time.</p>
 
       <h2>3. Digital downloads and licence</h2>
-      <p>You may print and use a product for your own personal planning. You may not resell, share, republish or upload the files, or sell printed copies of them.</p>
+      <p>When you buy or download a product, you get a personal, non-transferable licence to print and use it for your own planning. You may not resell, share, republish, upload or redistribute the files, or sell printed copies of them. All designs, text, images and files remain the property of Ivory &amp; Saffron.</p>
 
       <h2>4. Payments and prices</h2>
-      <p>Prices are shown in US dollars. Payments are processed by Gumroad, or by Amazon for paperbacks. We do not store card details.</p>
+      <p>Prices are shown in US dollars unless stated otherwise. Payments are processed by Gumroad, or by Amazon for paperbacks. We do not store card details. Prices and promotions may change at any time, and discount codes are valid only for the period stated with them.</p>
 
       <h2>5. Refunds</h2>
-      <p>Refunds for digital products are handled through Gumroad under its refund policy. Paperback returns follow Amazon's returns policy.</p>
+      <p>Refunds for digital products are handled through Gumroad under its refund policy. Paperback returns follow Amazon's returns policy. We cannot refund a product that has already been downloaded and used, except where the law requires it.</p>
 
-      <h2>6. Not financial advice</h2>
-      <p>Our planners are tools for organising information. They are not financial, legal or tax advice. Make your own decisions, and talk to a qualified adviser for personal financial matters.</p>
+      <h2>6. Not financial, legal or tax advice</h2>
+      <p>Our planners are tools for organising information. They do not give financial, legal, tax, investment or medical advice, and they do not guarantee any particular result. Make your own decisions, and speak to a qualified professional before acting on any money matter.</p>
 
       <h2>7. Free products</h2>
-      <p>Free downloads are provided as is, without warranty.</p>
+      <p>Free downloads are provided as they are, without any warranty, and may be changed or withdrawn at any time.</p>
 
-      <h2>8. Changes</h2>
-      <p>We may update these terms and products. The latest version is always on this page.</p>
+      <h2>8. Disclaimers and no warranty</h2>
+      <p>The site and products are provided on an "as is" and "as available" basis. To the fullest extent the law allows, we make no warranties, express or implied, about the site, the products, their fitness for a particular purpose, or that the site will be uninterrupted or error-free.</p>
 
-      <h2>9. Contact</h2>
+      <h2>9. Limitation of liability</h2>
+      <p>To the fullest extent the law allows, Ivory &amp; Saffron is not liable for any indirect, incidental, special or consequential loss, including loss of data, profits or savings, arising from your use of the site or products. Our total liability for any claim is limited to the amount you paid us for the product in question, or, for a free product, to zero.</p>
+
+      <h2>10. Third-party services</h2>
+      <p>We use third-party services, including Gumroad, Amazon and other platforms that link from this site. We are not responsible for their content, availability, pricing, payment processing or policies. Please read their terms before using them.</p>
+
+      <h2>11. Your responsibilities</h2>
+      <p>You agree to use the site lawfully, not to interfere with its operation, not to copy or scrape it for commercial use, and not to attempt to access areas you are not authorised to use.</p>
+
+      <h2>12. Intellectual property</h2>
+      <p>The name Ivory &amp; Saffron, the logo, the website design and all products are protected by copyright and trademark law. Any use beyond what these terms allow requires our written permission.</p>
+
+      <h2>13. Indemnity</h2>
+      <p>You agree to indemnify Ivory &amp; Saffron against any claim arising from your misuse of the site or products, or from your breach of these terms.</p>
+
+      <h2>14. Changes to these terms</h2>
+      <p>We may update these terms and our products at any time. The latest version is always on this page, and continued use of the site means you accept the changes.</p>
+
+      <h2>15. Governing law</h2>
+      <p>These terms are governed by the laws of Pakistan. Any dispute is subject to the courts of Pakistan, unless a mandatory consumer law of your country applies.</p>
+
+      <h2>16. Contact</h2>
       <p>Questions about these terms: <NuxtLink to="/contact">use the contact form</NuxtLink>.</p>
     </div>
   </main>
