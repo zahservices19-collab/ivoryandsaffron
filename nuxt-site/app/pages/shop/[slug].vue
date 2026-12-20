@@ -46,6 +46,27 @@
 import { getProduct } from '~/data/products'
 const route = useRoute()
 const product = computed(() => getProduct(String(route.params.slug)))
+const SITE = 'https://ivoryandsaffron-zah-services.vercel.app'
+useHead({
+  link: [{ rel: 'canonical', href: () => `${SITE}/shop/${String(route.params.slug)}` }],
+  script: [{
+    type: 'application/ld+json',
+    innerHTML: () => JSON.stringify({
+      '@context': 'https://schema.org',
+      '@type': 'Product',
+      name: product.value?.name,
+      description: product.value?.summary,
+      brand: { '@type': 'Brand', name: 'Ivory & Saffron' },
+      offers: {
+        '@type': 'Offer',
+        price: product.value?.free ? '0' : (product.value?.price.match(/[\d.]+/)?.[0] ?? '0'),
+        priceCurrency: 'USD',
+        availability: 'https://schema.org/InStock',
+        url: product.value?.gumroadUrl ?? `${SITE}/shop/${String(route.params.slug)}`
+      }
+    })
+  }]
+})
 useSeoMeta({
   title: () => `${product.value?.name ?? 'Product'} | Ivory & Saffron`,
   description: () => product.value?.summary ?? 'Ivory & Saffron planners and printables.'
