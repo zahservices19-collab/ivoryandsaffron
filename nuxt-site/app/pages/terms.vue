@@ -17,7 +17,9 @@
       <p>Prices are shown in US dollars unless stated otherwise. Payments are processed by Gumroad, or by Amazon for paperbacks. We do not store card details. Prices and promotions may change at any time, and discount codes are valid only for the period stated with them.</p>
 
       <h2>5. Refunds</h2>
-      <p>Refunds for digital products are handled through Gumroad under its refund policy. Paperback returns follow Amazon's returns policy. We cannot refund a product that has already been downloaded and used, except where the law requires it.</p>
+      <p><strong>Digital products.</strong> Digital planners and printables are delivered instantly as downloads through Gumroad. Because they are delivered immediately, we don't offer refunds once a file has been downloaded, except where the file is faulty, damaged or cannot be opened. If that happens, email us within 7 days of purchase at zahservices19@gmail.com with your order receipt and a short description of the problem. We will replace the file or refund the purchase. Refunds are processed through Gumroad. Nothing in this section limits any rights you have under the consumer law where you live.</p>
+      <p><strong>Paperback books.</strong> Paperback copies are printed on demand and shipped by Amazon under Amazon's own delivery and return policies. We don't handle paperback shipping or returns directly. For a damaged or incorrect copy, contact Amazon or use its returns process for your order. Amazon's returns policy: <a href="https://www.amazon.com/gp/help/customer/display.html?nodeId=GKM69DUUYKQWKW5Q" target="_blank" rel="noopener">amazon.com returns and refunds help</a>.</p>
+      <p><strong>Shipping.</strong> We don't ship any products ourselves. Digital products are delivered by download, and paperbacks are delivered by Amazon.</p>
 
       <h2>6. Not financial, legal or tax advice</h2>
       <p>Our planners are tools for organising information. They do not give financial, legal, tax, investment or medical advice, and they do not guarantee any particular result. Make your own decisions, and speak to a qualified professional before acting on any money matter.</p>
