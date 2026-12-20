@@ -1,5 +1,6 @@
-// Vercel Function: receives contact-form messages.
-// Validates the input and returns a result. Forwarding to an inbox is added once an address is chosen.
+// Vercel Function: receives contact-form messages and forwards them to the inbox.
+// The forwarding URL is read from the CONTACT_WEBHOOK_URL environment variable (never stored in the repo).
+// That URL is a Zapier catch hook that emails zahservices19@gmail.com.
 export default async function handler(req, res) {
   if (req.method !== 'POST') {
     res.status(405).json({ ok: false, error: 'Method not allowed' });
@@ -16,6 +17,25 @@ export default async function handler(req, res) {
     res.status(400).json({ ok: false, error: 'Please fill in name, a valid email and a message.' });
     return;
   }
-  console.log('contact message received', { email, length: message.length });
-  res.status(200).json({ ok: true });
+
+  const webhook = process.env.CONTACT_WEBHOOK_URL;
+  if (!webhook) {
+    console.error('CONTACT_WEBHOOK_URL is not set; contact message not forwarded');
+    res.status(500).json({ ok: false, error: 'Sorry, the message could not be sent. Please try again later.' });
+    return;
+  }
+
+  try {
+    const forward = await fetch(webhook, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ name, email, message, submittedAt: new Date().toISOString() }),
+    });
+    if (!forward.ok) throw new Error(`webhook responded ${forward.status}`);
+    console.log('contact message forwarded', { length: message.length });
+    res.status(200).json({ ok: true });
+  } catch (err) {
+    console.error('contact forwarding failed', err);
+    res.status(502).json({ ok: false, error: 'Sorry, the message could not be sent. Please try again later.' });
+  }
 }
