@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ivoryandsaffron-zah-services.vercel.app/sitemap.xml
