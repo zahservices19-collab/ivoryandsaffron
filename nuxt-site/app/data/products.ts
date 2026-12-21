@@ -25,7 +25,7 @@ export const products: Product[] = [
     ],
     price: '$7 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/money-reset-2027',
-    amazonUrl: null,
+    amazonUrl: 'https://www.amazon.com/dp/B0HX5W91FH',
     amazonNote: 'Paperback coming soon on Amazon.',
     includes: [
       'Start-here guide and simple money rules',
