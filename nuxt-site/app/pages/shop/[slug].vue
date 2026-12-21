@@ -32,6 +32,7 @@
             <button v-else class="btn" disabled>Coming soon</button>
           </div>
           <p v-if="!product.amazonUrl && product.amazonNote" class="tag">{{ product.amazonNote }}</p>
+          <p v-if="product.amazonUrl" class="tag">Paperback ships to selected countries on Amazon. Digital downloads from Gumroad are available worldwide.</p>
         </div>
       </div>
     </div>
