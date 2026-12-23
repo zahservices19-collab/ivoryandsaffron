@@ -56,7 +56,7 @@ export const products: Product[] = [
     summary: 'A printable meal planner with a balanced-plate guide, calorie and water tracker pages, grocery list pages and 11 recipe ideas.',
     description: [
       'Plan your meals for the week, check your pantry, then shop from a list grouped by aisle.',
-      'Recipes are adapted from widely used home-cooking methods and have not been kitchen-tested by us. Check labels for allergens. General guidance, not medical advice.'
+      'The recipes are adapted from published recipes. We have not kitchen-tested them. Allergen notes may be incomplete, so check every label. General planning information, not medical or dietary advice.'
     ],
     price: '$5 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/klhpef',
@@ -85,7 +85,7 @@ export const products: Product[] = [
     includes: [
       'Start-here guide',
       'Month at a glance',
-      'Habit tracker (10 habits)',
+      'Habit tracker (up to 10 habits)',
       '5 weekly check-ins',
       'Monthly review',
       'US Letter and A4'
