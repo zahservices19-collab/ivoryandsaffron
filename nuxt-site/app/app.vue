@@ -6,6 +6,7 @@
         <nav>
           <NuxtLink to="/">Home</NuxtLink>
           <NuxtLink to="/shop">Shop</NuxtLink>
+          <NuxtLink to="/blog">Blog</NuxtLink>
           <NuxtLink to="/about">About</NuxtLink>
           <NuxtLink to="/contact">Contact</NuxtLink>
           <NuxtLink to="/terms">Terms</NuxtLink>
@@ -16,6 +17,7 @@
     <footer class="site">
       <div class="wrap">
         <NuxtLink to="/shop">Shop</NuxtLink>
+        <NuxtLink to="/blog">Blog</NuxtLink>
         <NuxtLink to="/about">About</NuxtLink>
         <NuxtLink to="/contact">Contact</NuxtLink>
         <NuxtLink to="/terms">Terms and conditions</NuxtLink>
