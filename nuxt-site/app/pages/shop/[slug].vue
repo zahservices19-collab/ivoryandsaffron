@@ -24,7 +24,7 @@
             </a>
           </div>
         </div>
-        <div class="card" v-if="!product.free">
+        <div class="card" v-if="product.amazonUrl || product.amazonNote">
           <h3>Paperback</h3>
           <p>A printed copy, shipped by Amazon.</p>
           <div class="actions">

@@ -49,6 +49,47 @@ export const products: Product[] = [
     amazonUrl: null,
     includes: ['Printable monthly budget', '30-day no-spend tracker', 'Letter and A4 sizes'],
     free: true
+  },
+  {
+    slug: 'weekly-meal-planner',
+    name: 'Weekly Meal Planner, Grocery List and Calorie Tracker',
+    summary: 'A printable meal planner with a balanced-plate guide, calorie and water tracker pages, grocery list pages and 11 recipe ideas.',
+    description: [
+      'Plan your meals for the week, check your pantry, then shop from a list grouped by aisle.',
+      'Recipes are adapted from widely used home-cooking methods and have not been kitchen-tested by us. Check labels for allergens. General guidance, not medical advice.'
+    ],
+    price: '$5 digital',
+    gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/klhpef',
+    amazonUrl: null,
+    includes: [
+      'Start-here and balanced-plate guides',
+      'Pantry check',
+      '4 weekly meal plans',
+      'Calorie and water tracker pages',
+      'Grocery list pages',
+      'Blank recipe cards and 11 recipe ideas',
+      'US Letter and A4'
+    ]
+  },
+  {
+    slug: 'wellness-tracker',
+    name: 'Wellness Tracker: Water, Sleep, Steps, Mood and Habits',
+    summary: 'A printable tracker for water, sleep, movement, mood and habits, with an optional calorie column.',
+    description: [
+      'Note your water, sleep, steps and mood, tick off your habits, and look back at the end of the month.',
+      'Undated, so you can print it for any month. A personal log, not medical advice.'
+    ],
+    price: '$5 digital',
+    gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/cspson',
+    amazonUrl: null,
+    includes: [
+      'Start-here guide',
+      'Month at a glance',
+      'Habit tracker (10 habits)',
+      '5 weekly check-ins',
+      'Monthly review',
+      'US Letter and A4'
+    ]
   }
 ]
 
@@ -60,6 +101,5 @@ export const upcoming: UpcomingProduct[] = [
   { name: 'Ramadan Planner 2027', summary: 'Planner for the Ramadan month, with daily and weekly pages.', price: 'About $6', target: 'Launch by mid-January 2027' },
   { name: 'Debt Payoff Tracker Kit', summary: 'Track balances, payments and progress toward debt-free.', price: 'About $5', target: 'Pipeline' },
   { name: 'Savings Challenge Pack', summary: 'Printable savings challenges to build a habit one week at a time.', price: 'About $4', target: 'Pipeline' },
-  { name: 'Weekly Meal Planner and Grocery List', summary: 'Plan the week\'s meals and build a shopping list in one place.', price: 'About $5', target: 'Pipeline' },
   { name: 'Money Reset Bundle', summary: 'The planner, debt tracker and savings pack in one bundle.', price: 'Bundle price', target: 'Later' }
 ]
