@@ -57,6 +57,27 @@ export const products: Product[] = [
     ]
   },
   {
+    slug: 'ramadan-adventure-2027-kids',
+    name: 'My Ramadan Adventure 2027: Kids Planner and Activity Pages',
+    summary: '24 printable pages of missions, goals and colouring. US Letter and A4 PDF.',
+    description: [
+      'Join Hilal the moon, Noor the lantern and Tam the date for Ramadan 2027.',
+      'Ramadan is expected to begin on 8 February 2027, subject to moon sighting.',
+      'A digital download: nothing is posted to you. For children with a grown-up\'s help. Not religious or medical advice. For your own family only.'
+    ],
+    price: '$4 digital',
+    gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/xnfemx',
+    amazonUrl: null,
+    includes: [
+      '30 daily missions with stars to colour',
+      'Moon chart and goal stars',
+      'Kindness jar, maze and word search',
+      'Colouring pages and an Eid card to make',
+      'A certificate at the end',
+      '24 pages, US Letter and A4'
+    ]
+  },
+  {
     slug: 'free-monthly-budget-kit',
     name: 'Free Monthly Budget Kit',
     summary: 'A free printable monthly budget and a 30-day no-spend tracker. Letter and A4.',
