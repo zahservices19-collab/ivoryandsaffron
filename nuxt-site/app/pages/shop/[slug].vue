@@ -4,7 +4,7 @@
       <p><NuxtLink to="/shop">&larr; Back to shop</NuxtLink></p>
       <h1>{{ product.name }}</h1>
       <p class="tag">{{ product.summary }}</p>
-      <div class="cover" style="max-width:420px">{{ product.name }}</div>
+      <img class="cover" style="max-width:640px" :src="`/covers/${product.slug}.jpg`" :alt="product.name" width="1280" height="720">
       <p class="price">{{ product.price }}</p>
       <p v-for="(para, i) in product.description" :key="i">{{ para }}</p>
 

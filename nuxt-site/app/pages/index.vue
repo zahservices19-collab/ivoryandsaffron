@@ -20,7 +20,7 @@
       <h2>Featured</h2>
       <div class="grid">
         <NuxtLink v-for="p in products" :key="p.slug" :to="`/shop/${p.slug}`" class="card" style="text-decoration:none;color:inherit">
-          <div class="cover">{{ p.name }}</div>
+          <img class="cover" :src="`/covers/${p.slug}.jpg`" :alt="p.name" width="1280" height="720" loading="lazy">
           <h3>{{ p.name }}</h3>
           <p>{{ p.summary }}</p>
           <p class="price">{{ p.price }}</p>

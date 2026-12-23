@@ -14,6 +14,7 @@ export interface Product {
   free?: boolean
 }
 
+// Each product needs a 16:9 cover at public/covers/<slug>.jpg
 export const products: Product[] = [
   {
     slug: 'money-reset-planner-2027',
@@ -63,7 +64,7 @@ export const products: Product[] = [
     description: [
       'Join Hilal the moon, Noor the lantern and Tam the date for Ramadan 2027.',
       'Ramadan is expected to begin on 8 February 2027, subject to moon sighting.',
-      'A digital download: nothing is posted to you. For children with a grown-up\'s help. Not religious or medical advice. For your own family only.'
+      'A digital download: nothing is posted to you. Suggested for ages about 5 to 10, with a grown-up\'s help. Not religious or medical advice. For your own family only.'
     ],
     price: '$4 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/xnfemx',
