@@ -38,6 +38,25 @@ export const products: Product[] = [
     badge: 'Best seller'
   },
   {
+    slug: 'planner-bundle',
+    name: 'Planner Bundle: 2027 Money, Weekly Meals and Wellness Printables',
+    summary: 'Three printable planners together: the 2027 Money Reset Budget Planner, the weekly meal planner and the wellness tracker.',
+    description: [
+      'Money, meals and daily habits, on paper. This bundle holds three of our printables. Bought one at a time the three cost $17. The bundle is $12.',
+      'Digital download only. Nothing is shipped. The meal and wellness pages are general planning tools, not medical or dietary advice, and no health, weight or money result is promised.',
+      'The recipes are adapted from published recipes and have not been kitchen-tested. Allergen notes may be incomplete, so check every label.',
+      'Personal use only. No sharing, resale or redistribution.'
+    ],
+    price: '$12 digital',
+    gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/hnvvmi',
+    amazonUrl: null,
+    includes: [
+      '2027 Money Reset Budget Planner: 22-page planner, 12 dated 2027 calendars and a 47-page hyperlinked tablet version (Letter, A4 and tablet PDFs)',
+      'Weekly Meal Planner, Grocery List and Calorie Tracker: 16 pages (Letter and A4)',
+      'Wellness Tracker: water, sleep, steps, mood and habits, 10 pages (Letter and A4)'
+    ]
+  },
+  {
     slug: 'free-monthly-budget-kit',
     name: 'Free Monthly Budget Kit',
     summary: 'A free printable monthly budget and a 30-day no-spend tracker. Letter and A4.',
