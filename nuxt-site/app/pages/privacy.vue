@@ -1,0 +1,40 @@
+<template>
+  <main class="page">
+    <div class="wrap">
+      <h1>Privacy policy</h1>
+      <p class="tag">Last updated 24 December 2026</p>
+
+      <h2>Who we are</h2>
+      <p>This website is operated by Ivory &amp; Saffron (ZAH Solutions), Pakistan. You can reach us through the <NuxtLink to="/contact">contact form</NuxtLink> or at zahservices19@gmail.com.</p>
+
+      <h2>Contact form</h2>
+      <p>When you send us a message, we receive your name, email address, message and the time you sent it. We use these to reply to you. The message passes through our website host (Vercel) and an automation service (Zapier) to our Gmail inbox (Google).</p>
+
+      <h2>Visit statistics and session replay</h2>
+      <p>We use Microsoft Clarity to see how visitors use this website, such as which pages are viewed, where people click and scroll, and replays of visits. Clarity hides what you type into form fields. It uses cookies and similar technologies. Microsoft says it does not place these cookies for visitors in the European Economic Area, the United Kingdom or Switzerland unless consent is received, and this site does not currently ask for or send that consent. Microsoft also processes this data under the <a href="https://www.microsoft.com/privacy/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>. You can block cookies and scripts in your browser.</p>
+
+      <h2>Hosting</h2>
+      <p>Vercel hosts this website and processes technical information, such as your IP address and browser type, to deliver and protect the pages.</p>
+
+      <h2>Purchases and downloads</h2>
+      <p>Digital products, including free ones, are delivered by Gumroad. Gumroad collects your details and payment information, and shares your email address and order details with us as the seller. Paperbacks are sold by Amazon. We do not receive your card details. See the <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad privacy policy</a> and Amazon's privacy notice.</p>
+
+      <h2>Sharing</h2>
+      <p>We do not sell your personal information. The services named above process it to run the website and handle orders, and they may do so in countries other than yours.</p>
+
+      <h2>Your choices</h2>
+      <p>You can ask us what information we hold about you, or ask us to correct or delete it, by emailing zahservices19@gmail.com. You may also have other rights under the law where you live.</p>
+
+      <h2>Changes</h2>
+      <p>If we change this policy, we will update this page and the date above.</p>
+    </div>
+  </main>
+</template>
+
+<script setup lang="ts">
+useSeoMeta({
+  title: 'Privacy policy | Ivory & Saffron',
+  ogTitle: 'Privacy policy | Ivory & Saffron',
+  description: 'What information the Ivory & Saffron website collects and how it is used.'
+})
+</script>

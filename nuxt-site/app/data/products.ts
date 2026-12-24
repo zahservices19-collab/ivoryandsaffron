@@ -10,11 +10,10 @@ export interface Product {
   amazonUrl: string | null
   amazonNote?: string
   includes: string[]
-  badge?: string
   free?: boolean
 }
 
-// Each product needs a 16:9 cover at public/covers/<slug>.jpg
+// Each product needs a 16:9 cover at public/covers/<slug>.jpg and sample pages at public/previews/<slug>.jpg
 export const products: Product[] = [
   {
     slug: 'money-reset-planner-2027',
@@ -35,8 +34,7 @@ export const products: Product[] = [
       'Spending log, savings tracker and sinking funds',
       'Debt payoff plan, 30-day no-spend challenge',
       'Monthly and yearly reviews, and 12 dated 2027 calendars'
-    ],
-    badge: 'Best seller'
+    ]
   },
   {
     slug: 'planner-bundle',

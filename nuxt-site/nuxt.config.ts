@@ -6,10 +6,14 @@ export default defineNuxtConfig({
     head: {
       htmlAttrs: { lang: 'en' },
       title: 'Ivory & Saffron | Planners & Printables',
+      link: [
+        { rel: 'icon', type: 'image/png', href: '/favicon.png' },
+        { rel: 'apple-touch-icon', href: '/apple-touch-icon.png' }
+      ],
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'google-site-verification', content: 'xNG-dms1GNMLF-P0GZXGQhlM8xGAK9UB6xF80ThDmn4' },
-        { name: 'description', content: 'Calm, simple planners and printables for everyday life: money, home, productivity and seasonal planning.' }
+        { name: 'description', content: 'Calm, simple planners and printables for everyday life: budgets, meals, wellbeing habits and the seasons.' }
       ],
       script: [
         {

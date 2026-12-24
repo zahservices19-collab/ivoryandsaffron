@@ -17,6 +17,7 @@
 import { posts } from '~/data/posts'
 useSeoMeta({
   title: 'Blog | Ivory & Saffron',
+  ogTitle: 'Blog | Ivory & Saffron',
   description: 'Budgeting, savings and planning guides from Ivory & Saffron, with free printables to try.'
 })
 </script>

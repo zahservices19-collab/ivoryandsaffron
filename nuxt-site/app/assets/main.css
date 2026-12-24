@@ -33,3 +33,7 @@ form textarea { min-height: 140px; }
 footer.site { border-top: 1px solid var(--line); padding: 28px 0; color: var(--muted); font-size: .95rem; }
 footer.site a { color: var(--muted); margin-right: 16px; }
 @media (max-width: 640px) { h1 { font-size: 1.9rem; } nav a { margin: 0 12px 0 0; } }
+.plainlink { text-decoration: none; color: inherit; }
+.actions.buy { align-items: center; margin: 0 0 20px; }
+.actions.buy .price { margin: 0; }
+img.preview { width: 100%; height: auto; display: block; border: 1px solid var(--line); }

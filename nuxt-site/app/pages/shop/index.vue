@@ -2,7 +2,7 @@
   <main class="page">
     <div class="wrap">
       <h1>Shop</h1>
-      <p class="tag">Digital downloads from Gumroad, paperback copies from Amazon.</p>
+      <p class="tag">Digital downloads from Gumroad. The 2027 Money Reset Planner is also a paperback on Amazon.</p>
       <div class="grid">
         <div v-for="p in products" :key="p.slug" class="card">
           <img class="cover" :src="`/covers/${p.slug}.jpg`" :alt="p.name" width="1280" height="720" loading="lazy">
@@ -20,8 +20,6 @@
         <div v-for="u in upcoming" :key="u.name" class="card">
           <h3>{{ u.name }}</h3>
           <p>{{ u.summary }}</p>
-          <p class="price">{{ u.price }}</p>
-          <p class="tag">{{ u.target }}</p>
         </div>
       </div>
     </div>
@@ -31,7 +29,9 @@
 <script setup lang="ts">
 import { products, upcoming } from '~/data/products'
 useSeoMeta({
-  title: 'Shop | Ivory & Saffron',
-  description: 'Shop planners and printables from Ivory & Saffron. Digital downloads and paperback copies.'
+  title: 'Shop Printable Planners and Trackers | Ivory & Saffron',
+  ogTitle: 'Shop Printable Planners and Trackers | Ivory & Saffron',
+  description: 'Shop printable budget planners, meal planners, wellness trackers and Ramadan activity pages. PDF downloads from Gumroad.',
+  ogDescription: 'Shop printable budget planners, meal planners, wellness trackers and Ramadan activity pages. PDF downloads from Gumroad.'
 })
 </script>

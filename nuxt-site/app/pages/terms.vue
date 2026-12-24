@@ -58,5 +58,5 @@
 </template>
 
 <script setup lang="ts">
-useSeoMeta({ title: 'Terms and conditions | Ivory & Saffron', description: 'Terms and conditions for Ivory & Saffron digital and print products.' })
+useSeoMeta({ title: 'Terms and conditions | Ivory & Saffron', ogTitle: 'Terms and conditions | Ivory & Saffron', description: 'Terms and conditions for Ivory & Saffron digital and print products.' })
 </script>

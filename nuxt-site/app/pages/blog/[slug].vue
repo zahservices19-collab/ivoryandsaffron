@@ -35,9 +35,7 @@ import { getProduct } from '~/data/products'
 const route = useRoute()
 const post = computed(() => getPost(String(route.params.slug)))
 const product = computed(() => post.value ? getProduct(post.value.productSlug) : undefined)
-const SITE = 'https://ivoryandsaffron-zah-services.vercel.app'
 useHead({
-  link: [{ rel: 'canonical', href: () => `${SITE}/blog/${String(route.params.slug)}` }],
   script: [{
     type: 'application/ld+json',
     innerHTML: () => JSON.stringify({
@@ -53,6 +51,7 @@ useHead({
 })
 useSeoMeta({
   title: () => `${post.value?.title ?? 'Post'} | Ivory & Saffron`,
+  ogTitle: () => `${post.value?.title ?? 'Post'} | Ivory & Saffron`,
   description: () => post.value?.summary ?? 'Ivory & Saffron blog.'
 })
 </script>

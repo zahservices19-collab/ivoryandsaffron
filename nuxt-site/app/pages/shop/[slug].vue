@@ -4,9 +4,15 @@
       <p><NuxtLink to="/shop">&larr; Back to shop</NuxtLink></p>
       <h1>{{ product.name }}</h1>
       <p class="tag">{{ product.summary }}</p>
+      <div class="actions buy">
+        <span class="price">{{ product.price }}</span>
+        <a v-if="product.gumroadUrl" :href="product.gumroadUrl" class="btn" target="_blank" rel="noopener">{{ product.free ? 'Get it free' : 'Buy digital copy' }}</a>
+      </div>
       <img class="cover" style="max-width:640px" :src="`/covers/${product.slug}.jpg`" :alt="product.name" width="1280" height="720">
-      <p class="price">{{ product.price }}</p>
       <p v-for="(para, i) in product.description" :key="i">{{ para }}</p>
+
+      <h2>A look inside</h2>
+      <a :href="`/previews/${product.slug}.jpg`" target="_blank" rel="noopener" title="Open larger"><img class="preview" :src="`/previews/${product.slug}.jpg`" :alt="`Sample pages from ${product.name}`" width="1280" height="720" loading="lazy"></a>
 
       <h2>What's inside</h2>
       <ul class="plain">
@@ -35,6 +41,15 @@
           <p v-if="product.amazonUrl" class="tag">Paperback ships to selected countries on Amazon. Digital downloads from Gumroad are available worldwide.</p>
         </div>
       </div>
+
+      <h2>You might also like</h2>
+      <div class="grid">
+        <NuxtLink v-for="p in related" :key="p.slug" :to="`/shop/${p.slug}`" class="card plainlink">
+          <img class="cover" :src="`/covers/${p.slug}.jpg`" :alt="p.name" width="1280" height="720" loading="lazy">
+          <h3>{{ p.name }}</h3>
+          <p class="price">{{ p.price }}</p>
+        </NuxtLink>
+      </div>
     </div>
     <div class="wrap" v-else>
       <h1>Product not found</h1>
@@ -44,12 +59,17 @@
 </template>
 
 <script setup lang="ts">
-import { getProduct } from '~/data/products'
+import { getProduct, products } from '~/data/products'
 const route = useRoute()
 const product = computed(() => getProduct(String(route.params.slug)))
-const SITE = 'https://ivoryandsaffron-zah-services.vercel.app'
+// The bundle comes first on the pages of the three products it contains.
+const inBundle = ['money-reset-planner-2027', 'weekly-meal-planner', 'wellness-tracker']
+const related = computed(() => {
+  const slug = product.value?.slug ?? ''
+  const rank = (s: string) => (s === 'planner-bundle' && inBundle.includes(slug) ? 0 : 1)
+  return products.filter(p => p.slug !== slug).sort((a, b) => rank(a.slug) - rank(b.slug)).slice(0, 3)
+})
 useHead({
-  link: [{ rel: 'canonical', href: () => `${SITE}/shop/${String(route.params.slug)}` }],
   script: [{
     type: 'application/ld+json',
     innerHTML: () => JSON.stringify({
@@ -57,6 +77,7 @@ useHead({
       '@type': 'Product',
       name: product.value?.name,
       description: product.value?.summary,
+      image: `${SITE}/covers/${product.value?.slug}.jpg`,
       brand: { '@type': 'Brand', name: 'Ivory & Saffron' },
       offers: {
         '@type': 'Offer',
@@ -70,6 +91,9 @@ useHead({
 })
 useSeoMeta({
   title: () => `${product.value?.name ?? 'Product'} | Ivory & Saffron`,
-  description: () => product.value?.summary ?? 'Ivory & Saffron planners and printables.'
+  ogTitle: () => `${product.value?.name ?? 'Product'} | Ivory & Saffron`,
+  description: () => product.value?.summary ?? 'Ivory & Saffron planners and printables.',
+  ogDescription: () => product.value?.summary,
+  ogImage: () => `${SITE}/covers/${product.value?.slug}.jpg`
 })
 </script>

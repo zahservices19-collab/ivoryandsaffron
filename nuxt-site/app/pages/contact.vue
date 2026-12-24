@@ -9,7 +9,7 @@
       <div class="card" style="margin-top:12px">
         <p><strong>Where is my download?</strong> Digital files are emailed by Gumroad right after purchase. Check your spam folder, or sign in to Gumroad with the email you used.</p>
         <p><strong>Can I print it?</strong> Yes, print it for your own use at home, at work or at a print shop.</p>
-        <p><strong>When will the paperback be on Amazon?</strong> It is in Amazon review at the moment. The shop page will link to it once it is live.</p>
+        <p><strong>Is there a paperback?</strong> The <NuxtLink to="/shop/money-reset-planner-2027">2027 Money Reset Planner</NuxtLink> is also a paperback on Amazon, which ships to selected countries.</p>
         <p><strong>Do you take refunds?</strong> Digital refunds go through Gumroad, and paperback returns follow Amazon's policy. See the <NuxtLink to="/terms">terms</NuxtLink>.</p>
       </div>
 
@@ -17,6 +17,7 @@
         <div class="field"><label for="name">Name</label><input id="name" v-model="form.name" required autocomplete="name"></div>
         <div class="field"><label for="email">Email</label><input id="email" type="email" v-model="form.email" required autocomplete="email"></div>
         <div class="field"><label for="message">Message</label><textarea id="message" v-model="form.message" required></textarea></div>
+        <p class="tag">See how we handle your details in our <NuxtLink to="/privacy">privacy policy</NuxtLink>.</p>
         <button class="btn" type="submit" :disabled="busy">{{ busy ? 'Sending...' : 'Send message' }}</button>
         <p v-if="error" style="color:#8a2b2b">{{ error }}</p>
       </form>
@@ -44,5 +45,10 @@ async function send() {
   }
 }
 
-useSeoMeta({ title: 'Contact | Ivory & Saffron', description: 'Contact Ivory & Saffron about planners, printables and orders.' })
+useSeoMeta({
+  title: 'Contact Us About Orders and Downloads | Ivory & Saffron',
+  ogTitle: 'Contact Us About Orders and Downloads | Ivory & Saffron',
+  description: 'Questions about a planner, a download or an order? Read quick answers or send Ivory & Saffron a message.',
+  ogDescription: 'Questions about a planner, a download or an order? Read quick answers or send Ivory & Saffron a message.'
+})
 </script>
