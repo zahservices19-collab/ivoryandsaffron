@@ -34,6 +34,7 @@ export default defineNuxtConfig({
     }
   },
   nitro: {
-    prerender: { crawlLinks: true, routes: ['/'] }
+    // Cloudflare Pages redirects /shop to /shop/ for folder indexes, so it gets shop.html instead.
+    prerender: { crawlLinks: true, routes: ['/'], autoSubfolderIndex: !process.env.CF_PAGES }
   }
 })
