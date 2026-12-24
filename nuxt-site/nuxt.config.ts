@@ -13,6 +13,7 @@ export default defineNuxtConfig({
       meta: [
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'google-site-verification', content: 'xNG-dms1GNMLF-P0GZXGQhlM8xGAK9UB6xF80ThDmn4' },
+        { name: 'google-site-verification', content: 'A929gSUPluYI8_KpOtL8pQ4CM0P4dBrXnNgTYG8EhJA', key: 'gsv-pages' },
         { name: 'description', content: 'Calm, simple planners and printables for everyday life: budgets, meals, wellbeing habits and the seasons.' }
       ],
       script: [
