@@ -33,6 +33,7 @@
         <div class="card" v-if="product.amazonUrl || product.amazonNote">
           <h3>Paperback</h3>
           <p>A printed copy, shipped by Amazon.</p>
+          <p v-if="product.paperbackNote">{{ product.paperbackNote }}</p>
           <div class="actions">
             <a v-if="product.amazonUrl" :href="product.amazonUrl" class="btn" target="_blank" rel="noopener">Buy paperback on Amazon</a>
             <button v-else class="btn" disabled>Coming soon</button>

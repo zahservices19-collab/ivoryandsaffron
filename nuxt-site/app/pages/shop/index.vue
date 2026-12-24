@@ -2,7 +2,7 @@
   <main class="page">
     <div class="wrap">
       <h1>Shop</h1>
-      <p class="tag">Digital downloads from Gumroad. The 2027 Money Reset Planner is also a paperback on Amazon.</p>
+      <p class="tag">Digital downloads from Gumroad. Some titles are also paperbacks on Amazon.</p>
       <div class="grid">
         <div v-for="p in products" :key="p.slug" class="card">
           <img class="cover" :src="`/covers/${p.slug}.jpg`" :alt="p.name" width="1280" height="720" loading="lazy">

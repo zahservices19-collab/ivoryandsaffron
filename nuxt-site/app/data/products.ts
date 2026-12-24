@@ -9,6 +9,8 @@ export interface Product {
   gumroadUrl: string | null
   amazonUrl: string | null
   amazonNote?: string
+  // How the paperback differs from the download.
+  paperbackNote?: string
   includes: string[]
   free?: boolean
 }
@@ -99,7 +101,8 @@ export const products: Product[] = [
     ],
     price: '$5 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/klhpef',
-    amazonUrl: null,
+    amazonUrl: 'https://www.amazon.com/dp/B0HXJQ7M3C',
+    paperbackNote: 'The paperback is a longer edition: 118 pages covering 26 weeks, undated, printed in black ink.',
     includes: [
       'Start-here and balanced-plate guides',
       'Pantry check',
@@ -120,7 +123,8 @@ export const products: Product[] = [
     ],
     price: '$5 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/cspson',
-    amazonUrl: null,
+    amazonUrl: 'https://www.amazon.com/dp/B0HXJL6NRQ',
+    paperbackNote: 'The paperback is a longer edition: 52 pages covering 6 months, undated, printed in black ink.',
     includes: [
       'Start-here guide',
       'Month at a glance',

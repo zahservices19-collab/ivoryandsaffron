@@ -9,7 +9,7 @@
       <div class="card" style="margin-top:12px">
         <p><strong>Where is my download?</strong> Digital files are emailed by Gumroad right after purchase. Check your spam folder, or sign in to Gumroad with the email you used.</p>
         <p><strong>Can I print it?</strong> Yes, print it for your own use at home, at work or at a print shop.</p>
-        <p><strong>Is there a paperback?</strong> The <NuxtLink to="/shop/money-reset-planner-2027">2027 Money Reset Planner</NuxtLink> is also a paperback on Amazon, which ships to selected countries.</p>
+        <p><strong>Is there a paperback?</strong> The <NuxtLink to="/shop/money-reset-planner-2027">2027 Money Reset Planner</NuxtLink>, <NuxtLink to="/shop/weekly-meal-planner">Weekly Meal Planner</NuxtLink> and <NuxtLink to="/shop/wellness-tracker">Wellness Tracker</NuxtLink> are also paperbacks on Amazon, which ships to selected countries.</p>
         <p><strong>Do you take refunds?</strong> Digital refunds go through Gumroad, and paperback returns follow Amazon's policy. See the <NuxtLink to="/terms">terms</NuxtLink>.</p>
       </div>
 
