@@ -1,1 +1,1 @@
-export const SITE = 'https://ivoryandsaffron-zah-services.vercel.app'
+export const SITE = 'https://ivoryandsaffron.pages.dev'

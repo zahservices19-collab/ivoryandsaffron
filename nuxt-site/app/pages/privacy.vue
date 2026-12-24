@@ -8,13 +8,13 @@
       <p>This website is operated by Ivory &amp; Saffron (ZAH Solutions), Pakistan. You can reach us through the <NuxtLink to="/contact">contact form</NuxtLink> or at zahservices19@gmail.com.</p>
 
       <h2>Contact form</h2>
-      <p>When you send us a message, we receive your name, email address, message and the time you sent it. We use these to reply to you. The message passes through our website host (Vercel) and an automation service (Zapier) to our Gmail inbox (Google).</p>
+      <p>When you send us a message, we receive your name, email address, message and the time you sent it. We use these to reply to you. The message passes through our website host (Cloudflare) and an automation service (Zapier) to our Gmail inbox (Google).</p>
 
       <h2>Visit statistics and session replay</h2>
       <p>We use Microsoft Clarity to see how visitors use this website, such as which pages are viewed, where people click and scroll, and replays of visits. Clarity hides what you type into form fields. It uses cookies and similar technologies. Microsoft says it does not place these cookies for visitors in the European Economic Area, the United Kingdom or Switzerland unless consent is received, and this site does not currently ask for or send that consent. Microsoft also processes this data under the <a href="https://www.microsoft.com/privacy/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>. You can block cookies and scripts in your browser.</p>
 
       <h2>Hosting</h2>
-      <p>Vercel hosts this website and processes technical information, such as your IP address and browser type, to deliver and protect the pages.</p>
+      <p>Cloudflare hosts this website and processes technical information, such as your IP address and browser type, to deliver and protect the pages.</p>
 
       <h2>Purchases and downloads</h2>
       <p>Digital products, including free ones, are delivered by Gumroad. Gumroad collects your details and payment information, and shares your email address and order details with us as the seller. Paperbacks are sold by Amazon. We do not receive your card details. See the <a href="https://gumroad.com/privacy" target="_blank" rel="noopener">Gumroad privacy policy</a> and Amazon's privacy notice.</p>

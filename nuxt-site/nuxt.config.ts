@@ -22,7 +22,7 @@ export default defineNuxtConfig({
             '@context': 'https://schema.org',
             '@type': 'Organization',
             name: 'Ivory & Saffron',
-            url: 'https://ivoryandsaffron-zah-services.vercel.app/',
+            url: 'https://ivoryandsaffron.pages.dev/',
             sameAs: ['https://ivoryandsaffron.gumroad.com']
           })
         },
