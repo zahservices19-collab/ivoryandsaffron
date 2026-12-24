@@ -18,7 +18,7 @@
           <a :href="product.gumroadUrl ?? '/shop'" class="btn" target="_blank" rel="noopener">
             {{ product.free ? 'Get the free kit' : `See ${product.name}` }}
           </a>
-          <NuxtLink to="/shop" class="btn alt">Browse the shop</NuxtLink>
+          <NuxtLink :to="`/shop/${product.slug}`" class="btn alt">{{ product.amazonUrl ? 'Details and paperback' : 'Product details' }}</NuxtLink>
         </div>
       </div>
     </article>
