@@ -2,7 +2,7 @@
   <main class="page">
     <div class="wrap">
       <h1>Privacy policy</h1>
-      <p class="tag">Last updated 24 December 2026</p>
+      <p class="tag">Last updated 25 December 2026</p>
 
       <h2>Who we are</h2>
       <p>This website is operated by Ivory &amp; Saffron (ZAH Solutions), Pakistan. You can reach us through the <NuxtLink to="/contact">contact form</NuxtLink> or at zahservices19@gmail.com.</p>
@@ -12,6 +12,8 @@
 
       <h2>Visit statistics and session replay</h2>
       <p>We use Microsoft Clarity to see how visitors use this website, such as which pages are viewed, where people click and scroll, and replays of visits. Clarity hides what you type into form fields. It uses cookies and similar technologies. Microsoft says it does not place these cookies for visitors in the European Economic Area, the United Kingdom or Switzerland unless consent is received, and this site does not currently ask for or send that consent. Microsoft also processes this data under the <a href="https://www.microsoft.com/privacy/privacystatement" target="_blank" rel="noopener">Microsoft Privacy Statement</a>. You can block cookies and scripts in your browser.</p>
+
+      <p>We also use Google Analytics to count visits and see which pages are viewed, how visitors arrive, and actions such as scrolling and clicks on links to other sites. Google receives technical information about your browser and device. Outside the European Economic Area, the United Kingdom and Switzerland it uses cookies; inside those places we tell it not to store analytics cookies. We do not use it for advertising. See <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">how Google uses information from sites that use its services</a>.</p>
 
       <h2>Hosting</h2>
       <p>Cloudflare hosts this website and processes technical information, such as your IP address and browser type, to deliver and protect the pages.</p>

@@ -27,6 +27,11 @@ export default defineNuxtConfig({
             sameAs: ['https://ivoryandsaffron.gumroad.com']
           })
         },
+        { src: 'https://www.googletagmanager.com/gtag/js?id=G-9K4WDZHMDC', async: true },
+        {
+          // No ads, so ad consent is always denied; no analytics cookies in the EEA, UK and Switzerland without a consent banner.
+          innerHTML: "window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('consent','default',{ad_storage:'denied',ad_user_data:'denied',ad_personalization:'denied'});gtag('consent','default',{analytics_storage:'denied',region:['AT','BE','BG','HR','CY','CZ','DK','EE','FI','FR','DE','GR','HU','IE','IT','LV','LT','LU','MT','NL','PL','PT','RO','SK','SI','ES','SE','IS','LI','NO','GB','CH']});gtag('js',new Date());gtag('config','G-9K4WDZHMDC');"
+        },
         {
           type: 'text/javascript',
           innerHTML: '(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y);})(window, document, "clarity", "script", "zvv2bsm13g");'
