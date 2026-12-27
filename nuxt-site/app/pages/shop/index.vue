@@ -15,11 +15,12 @@
         </div>
       </div>
 
-      <h2>Coming next</h2>
+      <h2 id="coming-next">Coming next</h2>
       <div class="grid">
         <div v-for="u in upcoming" :key="u.name" class="card">
           <h3>{{ u.name }}</h3>
           <p>{{ u.summary }}</p>
+          <NotifyMe :product="u.name" />
         </div>
       </div>
     </div>

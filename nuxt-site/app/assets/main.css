@@ -37,3 +37,6 @@ footer.site a { color: var(--muted); margin-right: 16px; }
 .actions.buy { align-items: center; margin: 0 0 20px; }
 .actions.buy .price { margin: 0; }
 img.preview { width: 100%; height: auto; display: block; border: 1px solid var(--line); }
+dialog.notify { width: min(440px, calc(100% - 32px)); background: var(--cream); color: var(--ink); border: 1px solid var(--line); padding: 24px; }
+dialog.notify::backdrop { background: rgba(31,42,68,.6); }
+dialog.notify h3 { font-weight: normal; color: var(--navy); margin: 0 0 8px; }
