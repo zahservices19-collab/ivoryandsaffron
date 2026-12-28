@@ -20,7 +20,7 @@ export const products: Product[] = [
   {
     slug: 'money-reset-planner-2027',
     name: '2027 Money Reset Planner',
-    summary: 'A calm, simple budget workbook with a page for every money job, plus 2027 calendars.',
+    summary: 'Plan your monthly budget, track bills and savings, and review your progress with dated 2027 calendars.',
     description: [
       'Fill in what you earn, what you owe and what you want to save, then come back each month to see how it went.',
       'Works in any currency. Black and white, low ink, and easy to use with a pen. Use the pages that help and skip the rest.'
@@ -28,7 +28,6 @@ export const products: Product[] = [
     price: '$7 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/money-reset-2027',
     amazonUrl: 'https://www.amazon.com/dp/B0HX5W91FH',
-    amazonNote: 'Paperback coming soon on Amazon.',
     includes: [
       'Start-here guide and simple money rules',
       'A 4-week reset plan and a 2027 overview',
@@ -60,20 +59,20 @@ export const products: Product[] = [
   {
     slug: 'ramadan-adventure-2027-kids',
     name: 'My Ramadan Adventure 2027: Kids Planner and Activity Pages',
-    summary: '24 printable pages of missions, goals and colouring. US Letter and A4 PDF.',
+    summary: '24 printable pages of playful missions, kindness activities and coloring for kids. US Letter and A4 PDFs.',
     description: [
-      'Join Hilal the moon, Noor the lantern and Tam the date for Ramadan 2027.',
+      'Help your child explore Ramadan with Hilal the moon, Noor the lantern and Tam the date through daily missions, creativity and small acts of kindness.',
       'Ramadan is expected to begin on 8 February 2027, subject to moon sighting.',
-      'A digital download: nothing is posted to you. Suggested for ages about 5 to 10, with a grown-up\'s help. Not religious or medical advice. For your own family only.'
+      'A digital download: nothing is shipped. Suggested for ages about 5 to 10, with an adult\'s help. Not religious or medical advice. For your own family only.'
     ],
     price: '$4 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/xnfemx',
     amazonUrl: null,
     includes: [
-      '30 daily missions with stars to colour',
+      '30 daily missions with stars to color',
       'Moon chart and goal stars',
       'Kindness jar, maze and word search',
-      'Colouring pages and an Eid card to make',
+      'Coloring pages and an Eid card to make',
       'A certificate at the end',
       '24 pages, US Letter and A4'
     ]
@@ -118,7 +117,7 @@ export const products: Product[] = [
     name: 'Wellness Tracker: Water, Sleep, Steps, Mood and Habits',
     summary: 'A printable tracker for water, sleep, movement, mood and habits, with an optional calorie column.',
     description: [
-      'Note your water, sleep, steps and mood, tick off your habits, and look back at the end of the month.',
+      'Note your water, sleep, steps and mood, check off your habits, and look back at the end of the month.',
       'Undated, so you can print it for any month. A personal log, not medical advice.'
     ],
     price: '$5 digital',
