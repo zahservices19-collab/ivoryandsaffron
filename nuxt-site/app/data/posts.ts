@@ -159,7 +159,7 @@ export const posts: Post[] = [
       {
         heading: 'Start with what actually comes in',
         paragraphs: [
-          'A budget starts with one number: the money you take home each month, after tax and deductions. If your pay changes from month to month, add up the last three months and divide by three. Use that as a safe starting figure.'
+          'A budget starts with one number: the money you take home each month, after tax and deductions. If your pay changes from month to month, review recent amounts as context, plan cautiously around the money you actually have available, and revise the plan as payments arrive.'
         ]
       },
       {
@@ -208,9 +208,9 @@ export const posts: Post[] = [
         ]
       },
       {
-        heading: 'A worked example in rupees',
+        heading: 'A worked example in US dollars',
         paragraphs: [
-          'Imagine a monthly take-home pay of Rs 100,000. Under the rule, that becomes Rs 50,000 for needs, Rs 30,000 for wants and Rs 20,000 for savings and debt. Rent, utilities, groceries, transport and minimum loan payments would fit inside the first Rs 50,000. Dining out, streaming subscriptions, clothes and hobbies would come from the Rs 30,000. The Rs 20,000 goes to an emergency fund first, then to goals.',
+          'Imagine a monthly take-home pay of $2,000. Under the rule, that becomes $1,000 for needs, $600 for wants and $400 for savings or extra debt payments. Rent, utilities, groceries, transport and minimum loan payments would fit inside the first $1,000. Dining out, streaming subscriptions, clothes and hobbies would come from the $600. The $400 goes to an emergency fund first, then to goals.',
           'These numbers are only an example. The same split works in any currency, so use your own take-home pay.'
         ]
       },
