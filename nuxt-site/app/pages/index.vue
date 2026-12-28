@@ -22,7 +22,7 @@
       </section>
 
       <h2>Find a planner for your routine</h2>
-      <div class="grid">
+      <div class="grid four">
         <NuxtLink to="/shop/money-reset-planner-2027" class="card plainlink"><h3>Money</h3><p>Budgets, bills and savings pages you can fill in with a pen.</p></NuxtLink>
         <NuxtLink to="/shop/weekly-meal-planner" class="card plainlink"><h3>Meals</h3><p>Meal plans, grocery lists and recipe ideas.</p></NuxtLink>
         <NuxtLink to="/shop/wellness-tracker" class="card plainlink"><h3>Wellness</h3><p>Trackers for water, sleep, steps, mood and habits.</p></NuxtLink>

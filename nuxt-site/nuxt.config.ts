@@ -14,7 +14,7 @@ export default defineNuxtConfig({
         { name: 'viewport', content: 'width=device-width, initial-scale=1' },
         { name: 'google-site-verification', content: 'xNG-dms1GNMLF-P0GZXGQhlM8xGAK9UB6xF80ThDmn4' },
         { name: 'google-site-verification', content: 'A929gSUPluYI8_KpOtL8pQ4CM0P4dBrXnNgTYG8EhJA', key: 'gsv-pages' },
-        { name: 'description', content: 'Calm, simple planners and printables for everyday life: budgets, meals, wellbeing habits and the seasons.' }
+        { name: 'description', content: 'Calm, simple planners and printables for everyday life: budgets, meals, wellness habits and the seasons.' }
       ],
       script: [
         {
@@ -24,7 +24,7 @@ export default defineNuxtConfig({
             '@type': 'Organization',
             name: 'Ivory & Saffron',
             url: 'https://ivoryandsaffron.pages.dev/',
-            sameAs: ['https://ivoryandsaffron.gumroad.com']
+            sameAs: ['https://ivoryandsaffron.gumroad.com', 'https://www.instagram.com/ivoryandsaffron/', 'https://www.facebook.com/profile.php?id=1565040280016983', 'https://www.pinterest.com/ivoryandsaffron/']
           })
         },
         { src: 'https://www.googletagmanager.com/gtag/js?id=G-9K4WDZHMDC', async: true },

@@ -31,7 +31,7 @@ export const posts: Post[] = [
         ]
       },
       {
-        heading: 'Keep a short list of family favourites',
+        heading: 'Keep a short list of family favorites',
         paragraphs: [
           'Write down ten meals your household already likes. When you cannot think of anything, pick from that list. Add one new recipe a week if you want variety, and drop it if nobody enjoys it.'
         ]
@@ -87,13 +87,13 @@ export const posts: Post[] = [
       {
         heading: 'When Ramadan 2027 is expected',
         paragraphs: [
-          'Ramadan is expected to begin on 8 February 2027, subject to moon sighting. Check your local announcement nearer the time. Starting your preparations in January gives you time to print pages and gather colours.'
+          'Ramadan is expected to begin on 8 February 2027, subject to moon sighting. Check your local announcement nearer the time. Starting your preparations in January gives you time to print pages and gather colors.'
         ]
       },
       {
         heading: 'One small mission a day',
         paragraphs: [
-          'Children enjoy a clear task they can finish. Ideas include helping to set the table, saying thank you to someone, sharing a toy or calling a grandparent. Let them colour a star when it is done.'
+          'Children enjoy a clear task they can finish. Ideas include helping to set the table, saying thank you to someone, sharing a toy or calling a grandparent. Let them color a star when it is done.'
         ]
       },
       {
@@ -244,7 +244,7 @@ export const posts: Post[] = [
       {
         heading: 'Set rules you can keep',
         paragraphs: [
-          'Choose two or three simple rules. For example: no takeaway, no new clothes, and every purchase over a set amount waits 24 hours. Rules that are too strict tend to break in the first week and make people give up on the whole challenge.'
+          'Choose two or three simple rules. For example: no takeout, no new clothes, and every purchase over a set amount waits 24 hours. Rules that are too strict tend to break in the first week and make people give up on the whole challenge.'
         ]
       },
       {
