@@ -67,7 +67,7 @@ export const products: Product[] = [
     ],
     price: '$4 digital',
     gumroadUrl: 'https://ivoryandsaffron.gumroad.com/l/xnfemx',
-    amazonUrl: null,
+    amazonUrl: 'https://www.amazon.com/dp/B0HXZ9BHVV',
     includes: [
       '30 daily missions with stars to color',
       'Moon chart and goal stars',
@@ -140,7 +140,6 @@ export const getProduct = (slug: string) => products.find(p => p.slug === slug)
 // Products on the launch schedule. Shown as "Coming soon" until gumroadUrl is set. Move an item into `products` when it launches.
 export interface UpcomingProduct { name: string; summary: string; price: string; target: string }
 export const upcoming: UpcomingProduct[] = [
-  { name: 'My Ramadan Adventure 2027 Kids Paperback', summary: 'The paperback of our kids Ramadan planner and activity pages, coming to Amazon. The printable PDF is in the shop now.', price: 'About $10', target: 'In Amazon review' },
   { name: 'Debt Payoff Tracker Kit', summary: 'Track balances, payments and progress toward debt-free.', price: 'About $5', target: 'Pipeline' },
   { name: 'Savings Challenge Pack', summary: 'Printable savings challenges to build a habit one week at a time.', price: 'About $4', target: 'Pipeline' },
   { name: 'Money Reset Bundle', summary: 'The planner, debt tracker and savings pack in one bundle.', price: 'Bundle price', target: 'Later' }
