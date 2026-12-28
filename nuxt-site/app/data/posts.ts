@@ -283,7 +283,7 @@ export const posts: Post[] = [
       {
         heading: 'How to work out the monthly amount',
         paragraphs: [
-          'Write down the cost and the month it is due. Divide the cost by the number of months you have left until then. Put that amount into a separate sinking fund line in your budget each month. If a bill is Rs 24,000 due in 12 months, that is Rs 2,000 a month.'
+          'Write down the cost and the month it is due. Divide the cost by the number of months you have left until then. Put that amount into a separate sinking fund line in your budget each month. For example, if a bill is $600 due in 12 months, that is $50 a month.'
         ]
       },
       {
