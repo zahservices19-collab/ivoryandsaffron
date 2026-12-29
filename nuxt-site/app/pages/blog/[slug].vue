@@ -44,6 +44,7 @@ useHead({
       headline: post.value?.title,
       description: post.value?.summary,
       datePublished: post.value?.date,
+      image: `${SITE}/covers/${post.value?.productSlug}.jpg`,
       author: { '@type': 'Organization', name: 'Ivory & Saffron' },
       publisher: { '@type': 'Organization', name: 'Ivory & Saffron' }
     })
@@ -52,6 +53,9 @@ useHead({
 useSeoMeta({
   title: () => `${post.value?.title ?? 'Post'} | Ivory & Saffron`,
   ogTitle: () => `${post.value?.title ?? 'Post'} | Ivory & Saffron`,
-  description: () => post.value?.summary ?? 'Ivory & Saffron blog.'
+  description: () => post.value?.summary ?? 'Ivory & Saffron blog.',
+  ogDescription: () => post.value?.summary,
+  ogType: 'article',
+  ogImage: () => `${SITE}/covers/${post.value?.productSlug ?? 'planner-bundle'}.jpg`
 })
 </script>

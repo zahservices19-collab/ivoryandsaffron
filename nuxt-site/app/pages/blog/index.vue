@@ -5,7 +5,7 @@
       <p class="tag">Simple money and planning ideas, with free printables to try.</p>
       <div class="grid">
         <div class="card" v-for="post in posts" :key="post.slug">
-          <h3><NuxtLink :to="`/blog/${post.slug}`">{{ post.title }}</NuxtLink></h3>
+          <h2><NuxtLink :to="`/blog/${post.slug}`">{{ post.title }}</NuxtLink></h2>
           <p>{{ post.summary }}</p>
         </div>
       </div>

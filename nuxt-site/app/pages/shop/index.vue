@@ -6,7 +6,7 @@
       <div class="grid">
         <div v-for="p in products" :key="p.slug" class="card">
           <img class="cover" :src="`/covers/${p.slug}.jpg`" :alt="p.name" width="1280" height="720" loading="lazy">
-          <h3>{{ p.name }}</h3>
+          <h2>{{ p.name }}</h2>
           <p>{{ p.summary }}</p>
           <p class="price">{{ p.price }}</p>
           <div class="actions">
